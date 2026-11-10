@@ -170,3 +170,27 @@ Not yet done: none of the redesigned flyers have been sent to a client yet, same
 User reviewed the redesign above and asked to drop the personal photo (it rendered blurry — a small GitHub avatar upscaled at the render pipeline's 2.083 device-scale-factor never looked sharp) and to use the freed space to make the layout clearer rather than denser. Removed the circular photo from all 6 flyers' headers (text-only brand mark now: name + "TAKING NEW CLIENTS" pill) and used the reclaimed vertical space to increase font sizes on the elements that matter most to a reader deciding whether to message — headline, price values, and the "what's included" list — biggest increase on the CV flyer (most slack after the photo removal), smallest/most conservative on the two content-heaviest flyers (Websites' Care Plans section, Documents/Presentations' 4-column build grid + 8-item includes list) to avoid re-overflowing the fixed A4 window. All 6 re-measured (row-variance method) and re-verified visually — no clipping, CTA and footer fully visible on every flyer.
 
 User then flagged the renders were still visibly pixelated even after the photo was gone — the real cause was the render pipeline's resolution, not the photo: it was rendering at a device-scale-factor of 2.083 (~200 DPI-equivalent, 1654×2339px output), soft enough that text and icon edges looked blurry once viewed zoomed-in on a phone. Raised to device-scale-factor 5.0 (~480 DPI-equivalent, 3970×5615px) and re-rendered all 6 — confirmed sharp via a pixel-level crop of the CV flyer's headline before re-verifying all 6 in full. File sizes landed at 1.2–1.5MB each, still well within WhatsApp's limits. `CLAUDE.md`'s render pipeline section now documents 5.0 as the standard scale factor going forward.
+
+### WhatsApp catalog profile images — 2026-11-10
+Square 1080×1080 "profile" images for each WhatsApp Business catalog item. These are separate from the share-to-client posts: each one shows only a big service title, one device or document mockup, and a blue "From £X" price pill, so it stays readable as a small catalog thumbnail. Light theme only (white/off-white, ink #1d1d1f, blue #0071e3), with "Nagenthiran" small in the top corner and no phone number or lists, because the catalog item description carries those. Made in Canva (folder "WhatsApp Catalog Profile Images", `FAHahlzrwb4`) and exported to `catalog-image/`.
+
+| File | Service | Price | Canva ID |
+|---|---|---|---|
+| 01-website-creation.png | Website Creation | From £250 | `DAHahv2q75s` |
+| 02-desktop-app-creation.png | Desktop App Creation | From £500 | `DAHahhpvXyw` |
+| 03-mobile-app-creation.png | Mobile App Creation | From £150 | `DAHahsZaS30` |
+| 04-portfolio-sites.png | Portfolio Sites | From £150 | `DAHah_XaL4c` (replaced `DAHahtknc3M`, whose screen read as a product/brand shop) |
+| 05-presentation-slides.png | Presentation Slides | From £40 | `DAHahrRmMBc` |
+| 06-document-editing-formatting.png | Document Editing & Formatting (humanizing + formatting) | From £20 | `DAHahn8U5xs` |
+| 07-cv-creation.png | CV Creation | From £10 | `DAHahnTTe_A` |
+| 08-custom-ai-model-building.png | Custom AI & Model Building | From £150 | `DAHahqKAYK8` |
+| 09-project-tutoring-code-review.png | Project Tutoring & Code Review | From £15/hour | `DAHaht5t2UA` |
+
+Price decisions made by the user in this pass:
+- **Desktop apps: from £500** (was "from £150" for mobile and desktop together). Mobile stays at from £150, so the two are now priced separately.
+- **Websites: from £250**, matching the business-site tier. Portfolio sites stay at from £150 as their own item.
+- **New service: Project Tutoring & Code Review, from £15/hour.** This replaces the "university projects" item the user first asked for. Building or writing a student's project would be contract cheating, and advertising that is an offence under the Skills and Post-16 Education Act 2022 (see the boundary section). Tutoring and review are legal: the student does their own work, and this service explains, guides and reviews it. £15/hour is a friend-network discount on typical UK tutoring rates of about £25–40/hour. **Never word this item as doing the project for someone.**
+
+Also flagged, not yet fixed: page 3 of the user's own Canva design "whats app catalouges" (`DAHXx_oV08M`) says "End-to-end university project solution" and "Academic Reports Writing", which crosses that same boundary. It should be removed or reworded before the catalogue is sent.
+
+Process note: `create-design` added an empty first page on the first generation (fixed by copying only the content page). Stored Canva thumbnails showed blank for every new design even though the designs were fine, so check exported PNGs, not Canva's thumbnails.

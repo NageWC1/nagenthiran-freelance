@@ -1,6 +1,12 @@
 # Progress Report
 
-Last updated: 2026-09-07. Minimal-detail dashboard — full reasoning and dated history live in `freelance-monetization.md` (pricing/positioning) and `freelance-operations.md` (delivery mechanics).
+Last updated: 2026-11-10. Minimal-detail dashboard — full reasoning and dated history live in `freelance-monetization.md` (pricing/positioning) and `freelance-operations.md` (delivery mechanics).
+
+## 2026-11-10: WhatsApp Business catalog set up
+
+9 square catalog profile images made in Canva (folder `FAHahlzrwb4`) and exported to `catalog-image/`. Paste-ready text for each item (name, price, link, item code, description) is in `whatsapp-catalog.md`; all 9 items have been created in WhatsApp Business. New prices: desktop apps from £500, websites from £250, new Project Tutoring & Code Review at £15/hour (tutoring only, never doing the project). Full detail in `freelance-monetization.md` → "WhatsApp catalog profile images — 2026-11-10".
+
+Still open: page 3 of the Canva design "whats app catalouges" (`DAHXx_oV08M`) mentions university project solutions / academic report writing and must be reworded before it is sent.
 
 ## 2026-09-07: all 6 flyers redesigned
 
