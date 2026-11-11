@@ -1,6 +1,12 @@
 # Progress Report
 
-Last updated: 2026-09-07. Minimal-detail dashboard — full reasoning and dated history live in `freelance-monetization.md` (pricing/positioning) and `freelance-operations.md` (delivery mechanics).
+Last updated: 2026-11-11. Minimal-detail dashboard — full reasoning and dated history live in `freelance-monetization.md` (pricing/positioning) and `freelance-operations.md` (delivery mechanics).
+
+## 2026-09-07 → 2026-11-11: this file was stale — see `freelance-monetization.md` instead
+
+This dashboard went unmaintained while the real work moved to Canva and was tracked in `dicussion/progress-report.md` instead: the 7 pricing-catalog flyers, the 26-design individual-service-ad batch, the Canva Pro quota unblock, a full visual QA pass, the WhatsApp Business catalog (9 items, live), the desktop/mobile price split (desktop now from £500, mobile stays from £150), and — today — a fix to the catalogue's academic-framing page 3, a matching fix to the "app development flyer" (now two tiers, not one stale combined price), and drafted share-ready descriptions (name + caption + WhatsApp link + site link) for the Websites, Portfolios, CVs, Decks, and Apps posts in the Individual Service Ads folder. Full detail: `freelance-monetization.md`'s "2026-09-07 → 2026-11-10 catch-up" and "2026-11-11" entries, and `dicussion/progress-report.md`.
+
+**Pricing snapshot and next-action sections below are corrected as of today** (desktop app row was stale); the posts table and bug history below remain accurate for the original 6 local-HTML flyers specifically.
 
 ## 2026-09-07: all 6 flyers redesigned
 
@@ -34,7 +40,8 @@ All prices are a deliberate, researched discount off beginner-freelancer market 
 | CV / LinkedIn | £10–25 |
 | Websites | £150–350+ |
 | Website Care Plans | £10–35/mo |
-| Mobile/Desktop Apps | from £150, custom for full builds |
+| Mobile Apps | from £150, custom for full builds |
+| Desktop Apps | from £500, custom for full builds |
 | Documents/Slides | £35–85 |
 | AI Content Humanizing | £20–60+ |
 | Custom AI Tools | £150–250+, custom for automations |
@@ -51,4 +58,4 @@ From `freelance-operations.md`:
 
 ## Next action
 
-Nothing left to prepare. User sends Post 1 (`flyer-image/cv-resume-linkedin.png`) first, staggered from there — not all 6 to the same group in one go.
+The original 6-post plan below was overtaken by the Canva-based catalog/ad work (see the 2026-09-07 → 2026-11-11 note above) — the WhatsApp Business catalog is live, and the Individual Service Ads folder is being worked through post-by-post with the user. Remaining before that batch can go out: finish descriptions for Documents/AI-humanizing, Social Media, and Website Care Plans; get the user's verdict on the reskinned catalogue page 1 before touching pages 2–11; fix the Website dev flyer's missing WhatsApp number and the AI Content Humanizing flyer's contradictory mockup photo.
