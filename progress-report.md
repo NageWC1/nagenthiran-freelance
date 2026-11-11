@@ -2,11 +2,15 @@
 
 Last updated: 2026-11-11. Minimal-detail dashboard — full reasoning and dated history live in `freelance-monetization.md` (pricing/positioning) and `freelance-operations.md` (delivery mechanics).
 
-## 2026-09-07 → 2026-11-11: this file was stale — see `freelance-monetization.md` instead
+## 2026-11-11: Page 3 fixed, app flyer price split, Individual Service Ads descriptions drafted
 
-This dashboard went unmaintained while the real work moved to Canva and was tracked in `dicussion/progress-report.md` instead: the 7 pricing-catalog flyers, the 26-design individual-service-ad batch, the Canva Pro quota unblock, a full visual QA pass, the WhatsApp Business catalog (9 items, live), the desktop/mobile price split (desktop now from £500, mobile stays from £150), and — today — a fix to the catalogue's academic-framing page 3, a matching fix to the "app development flyer" (now two tiers, not one stale combined price), and drafted share-ready descriptions (name + caption + WhatsApp link + site link) for the Websites, Portfolios, CVs, Decks, and Apps posts in the Individual Service Ads folder. Full detail: `freelance-monetization.md`'s "2026-09-07 → 2026-11-10 catch-up" and "2026-11-11" entries, and `dicussion/progress-report.md`.
+Closed out both open items from 2026-11-10 below: page 3 of "whats app catalouges" (`DAHXx_oV08M`) was reworded to remove the university-project/academic-reports framing, and the desktop/mobile price split (from that same session) is now reflected in the master pricing table, which had never actually been updated to match. Also caught and fixed a stale "app development flyer" (`DAHYbp6A8i4`) still showing one combined £250 tier instead of the new split prices. Separately drafted share-ready descriptions (name + caption + WhatsApp link + matching site-demo link) for the Websites, Portfolios, CVs, Decks, and Apps posts in the "Individual Service Ads" Canva folder, at the user's request, ahead of sharing them one by one. Full detail: `freelance-monetization.md`'s 2026-11-11 entry and `dicussion/progress-report.md`.
 
-**Pricing snapshot and next-action sections below are corrected as of today** (desktop app row was stale); the posts table and bug history below remain accurate for the original 6 local-HTML flyers specifically.
+## 2026-11-10: WhatsApp Business catalog set up
+
+9 square catalog profile images made in Canva (folder `FAHahlzrwb4`) and exported to `catalog-image/`. Paste-ready text for each item (name, price, link, item code, description) is in `whatsapp-catalog.md`; all 9 items have been created in WhatsApp Business. New prices: desktop apps from £500, websites from £250, new Project Tutoring & Code Review at £15/hour (tutoring only, never doing the project). Full detail in `freelance-monetization.md` → "WhatsApp catalog profile images — 2026-11-10".
+
+~~Still open: page 3 of the Canva design "whats app catalouges" (`DAHXx_oV08M`) mentions university project solutions / academic report writing and must be reworded before it is sent.~~ **Fixed 2026-11-11, see above.**
 
 ## 2026-09-07: all 6 flyers redesigned
 
@@ -58,4 +62,4 @@ From `freelance-operations.md`:
 
 ## Next action
 
-The original 6-post plan below was overtaken by the Canva-based catalog/ad work (see the 2026-09-07 → 2026-11-11 note above) — the WhatsApp Business catalog is live, and the Individual Service Ads folder is being worked through post-by-post with the user. Remaining before that batch can go out: finish descriptions for Documents/AI-humanizing, Social Media, and Website Care Plans; get the user's verdict on the reskinned catalogue page 1 before touching pages 2–11; fix the Website dev flyer's missing WhatsApp number and the AI Content Humanizing flyer's contradictory mockup photo.
+The original 6-post plan below was overtaken by the Canva-based catalog/ad work (see 2026-11-10/11 above) — the WhatsApp Business catalog is live, and the Individual Service Ads folder is being worked through post-by-post with the user. Remaining before that batch can go out: finish descriptions for Documents/AI-humanizing, Social Media, and Website Care Plans; get the user's verdict on the reskinned catalogue page 1 before touching pages 2–11; fix the Website dev flyer's missing WhatsApp number and the AI Content Humanizing flyer's contradictory mockup photo.
