@@ -204,3 +204,21 @@ Three pieces of follow-up work, all in Canva:
 2. **"app development flyer" (`DAHYbp6A8i4`, in the Individual Service Ads folder) split into two tiers.** It still showed one combined "Custom Mobile & Desktop App Development, From £250" across both its pages — stale against the mobile/desktop price split decided in the entry above. Edited page 1 to "Custom Mobile App Development, From £150" and page 2 to "Custom Desktop App Development, From £500" with desktop-appropriate feature copy (swapped "Dual Store Support (iOS & Android)" for "Cross-Platform (Windows & Mac)"). Verified via thumbnails, committed. The master pricing table at the top of this file is now corrected to match (split into separate Mobile/Desktop rows — it had never actually been updated for the split above, only this prose note had it).
 
 3. **Descriptions drafted for sharing the Individual Service Ads folder's designs one by one**, per the user's request, with the live WhatsApp link (`https://wa.me/message/SRB27ITCG3N5F1`) and a link to the matching live demo on `nagenthiran.com/templates/` (or the homepage where no demo exists) attached to each. Covered so far: Websites (12 posts — 5 proof-type ads, 2 build-tier ads, online store, domain/hosting, 3 care-plan tiers), Portfolios (1 post), CVs (2 posts — CV rewrite, LinkedIn), Decks (2 posts — the combined-tier slide-deck design, the deck+report bundle), Apps (3 posts — the newly-split Mobile and Desktop tiers, App Store Submission). Still to do: Documents/AI-humanizing, Social Media, and a final review pass before any of these go out. Full list of names + descriptions: this conversation's transcript (not yet filed into a repo document — flag if you want these written into a dedicated file here).
+
+### 2026-12-01: Upwork profile — Portfolio section, 7 entries drafted
+New channel alongside the WhatsApp friend-network distribution: an Upwork profile (title and description already done in an earlier session, not detailed here). This session covered the Portfolio section — Upwork asks for a title, role, a ≤600-char description, and up to 5 skills per project.
+
+Source material is the `nagenthiran-portfolio` repo (separate repo, matches the palette this repo's flyers use): its main `index.html` has 10 project cards (mostly academic-style ML/medical demos — Parkinson's, Malaria, Heart/Breast Cancer prediction, Student Performance Indicator, plus Spot to Go, Sentiment Analysis, Movie Recommendation System, Web Scraper), and its `templates/` folder has a 20+-item sample-site gallery (fictional business sites/CVs/decks/apps used to pitch work without a real client site yet) grouped under Websites/Portfolios/CV/Slides/Desktop/Mobile.
+
+Chose 7 of these as Upwork portfolio entries, favoring relevance to what's actually being sold (web dev, mobile/desktop apps, document design, AI content editing) over the academic ML demos:
+1. **nagenthiran.com** — the portfolio/freelance site itself.
+2. **Spot to Go** — Android restaurant-finder app (Kotlin).
+3. **Web Scraper** — Python tool, live-site tables → CSV/Excel.
+4. **Harbour & Pine Estates** (`templates/real-estate-site/`) — sample estate-agency site, picked over the other 6 "Websites" sample sites as the single most broadly relatable business type.
+5. **Photography Portfolio Website — Wren & Line Photography** (`templates/photography/`).
+6. **Coffee Roastery Landing Page — Ashgrove Roasters** (`templates/roastery/`).
+7. **Skincare E-Commerce Website — Salt & Bloom** (`templates/skincare/`).
+
+For items 5–7 the user asked that the Upwork title not be just the bare fictional brand name (risks reading as a real past client) — titled instead as "[site type] — [brand name]". Full drafted title/role/description/skills for all 7 are saved in this session's Claude Code memory (`upwork_portfolio_items.md`), not duplicated into this file since it's working copy for pasting into Upwork, not pricing/positioning reasoning.
+
+Left out deliberately, still valid fallback options if more are wanted later: the 5 academic ML/medical project cards, the 3 remaining "Websites" sample sites (Steadfast Home Services, Caldwell Marsh Legal, Northgate Strength Studio), and the 5 portfolio-style templates (designer/developer/architect/filmmaker/writer).

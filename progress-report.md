@@ -1,6 +1,10 @@
 # Progress Report
 
-Last updated: 2026-11-11. Minimal-detail dashboard — full reasoning and dated history live in `freelance-monetization.md` (pricing/positioning) and `freelance-operations.md` (delivery mechanics).
+Last updated: 2026-12-01. Minimal-detail dashboard — full reasoning and dated history live in `freelance-monetization.md` (pricing/positioning) and `freelance-operations.md` (delivery mechanics).
+
+## 2026-12-01: Upwork profile — Portfolio section, 7 entries drafted
+
+New distribution channel alongside WhatsApp: an Upwork profile. Title and description were already done in an earlier session; this one covered the Portfolio section (title, role, ≤600-char description, up to 5 skills per project). Chose 7 items from the `nagenthiran-portfolio` repo's project cards and `templates/` sample-site gallery, favoring relevance to the services actually sold over the academic-style ML demos: **nagenthiran.com**, **Spot to Go** (Android app), **Web Scraper** (Python), **Harbour & Pine Estates** (sample real-estate site), and three more sample sites titled "[site type] — [brand name]" rather than the bare fictional name — **Photography Portfolio Website — Wren & Line Photography**, **Coffee Roastery Landing Page — Ashgrove Roasters**, **Skincare E-Commerce Website — Salt & Bloom**. Full drafted copy for all 7 saved in Claude Code memory; left-out candidates (5 ML/medical project cards, 3 more sample sites, 5 portfolio templates) are noted as fallback options. Full detail: `freelance-monetization.md`'s 2026-12-01 entry.
 
 ## 2026-11-11: Page 3 fixed, app flyer price split, Individual Service Ads descriptions drafted
 
