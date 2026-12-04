@@ -37,7 +37,7 @@ Here are the answers to your questions:
 
 **Average delivery time:** a landing page in 3–5 days, a 5-page site in 1–2 weeks, with one round of revisions included.
 
-**Availability:** I can take 2–3 projects a month on an ongoing basis. I reply within 24 hours on weekdays (Sri Lanka time, GMT+5:30, which overlaps your mornings).
+**Availability:** Available for ongoing work, with no cap on the number of projects. Send them as they come and I'll confirm a delivery date for each. I reply within 24 hours on weekdays (Sri Lanka time, GMT+5:30, which overlaps your mornings).
 
 Your clients' sites will be in French. I'm comfortable working from your French copy, or drafting it and having you check the wording.
 
